@@ -1,49 +1,89 @@
 <p align="center">
-  <img src="./assets/hero-cinematic.jpg" alt="MES Technology — building what’s next through digital products, enterprise systems, and connected intelligence" width="100%" />
+  <img src="./assets/hero-intelligence.jpg" alt="A connected intelligence system bringing software, industrial sensing, and real-time data into one operational core" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://mestechnology.com"><strong>EXPLORE MES TECHNOLOGY</strong></a>
+  <sub>SOFTWARE ENGINEERING · DIGITAL PRODUCTS · CONNECTED INTELLIGENCE</sub>
+</p>
+
+<h1 align="center">MES Technology</h1>
+
+<p align="center">
+  <strong>We engineer the digital systems that move businesses forward.</strong>
+</p>
+
+<p align="center">
+  Custom web platforms, enterprise software, and IoT monitoring systems—<br />
+  designed as one coherent path from complex requirements to dependable products.
+</p>
+
+<p align="center">
+  <a href="https://mestechnology.com"><strong>Visit our website ↗</strong></a>
   &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
-  <a href="mailto:info@mestechnology.com"><strong>START A CONVERSATION</strong></a>
+  <a href="mailto:info@mestechnology.com"><strong>Start a conversation ↗</strong></a>
 </p>
 
 <br />
 
-<h2 align="center">Complex technology. Clear business outcomes.</h2>
+---
 
-<p align="center">
-  MES Technology designs and engineers digital systems for organizations that refuse to stand still.<br />
-  From customer-facing products to enterprise platforms and connected environments, we turn ambitious requirements into dependable software.
-</p>
+<br />
+
+## Technology with a job to do.
+
+MES Technology is a software and digital solutions company focused on systems that create operational value. We combine product thinking, interface design, full-stack engineering, and connected data to turn demanding ideas into clear, usable technology.
+
+We work across the full product lifecycle—from defining the right system to engineering, deploying, and evolving it.
 
 <br />
 
 <p align="center">
-  <img src="./assets/capability-system.svg" alt="MES Technology capability system: digital products, enterprise systems, and connected systems" width="100%" />
+  <img src="./assets/capability-system.svg" alt="MES Technology capabilities across digital products, enterprise systems, and connected systems" width="100%" />
 </p>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>WEB PLATFORMS</strong><br /><br />
+      Responsive applications and sector-specific digital experiences shaped around real users, workflows, and commercial goals.
+    </td>
+    <td width="33%" valign="top">
+      <strong>CUSTOM SOFTWARE</strong><br /><br />
+      Full-stack systems with modern frontend architecture, scalable backend services, integrations, and cloud-ready delivery.
+    </td>
+    <td width="33%" valign="top">
+      <strong>IoT MONITORING</strong><br /><br />
+      Connected sensing, real-time telemetry, event processing, and interfaces that turn live signals into operational visibility.
+    </td>
+  </tr>
+</table>
 
 <br />
 
-## AirSense · Environmental Intelligence
+---
 
-### From live sensor signals to operational clarity.
+<br />
 
-AirSense is our environmental monitoring ecosystem for connected sensors and real-time operational visibility. It unifies data streaming, alert processing, and telemetry visualization in one focused system.
-
-<p align="center">
-  <img src="./assets/airsense-command.jpg" alt="AirSense environmental intelligence command interface visualizing connected sensors and real-time telemetry" width="100%" />
-</p>
-
-<p align="center">
-  <code>CONNECTED SENSORS</code>
-  &nbsp;→&nbsp;
-  <code>REAL-TIME STREAMING</code>
-  &nbsp;→&nbsp;
-  <code>ALERT PROCESSING</code>
-  &nbsp;→&nbsp;
-  <code>OPERATIONAL VISIBILITY</code>
-</p>
+<table>
+  <tr>
+    <td width="43%" valign="top">
+      <sub>CONNECTED ENVIRONMENTS / AIRSENSE</sub>
+      <h2>From sensor signal<br />to operational clarity.</h2>
+      <p>
+        AirSense is our environmental intelligence ecosystem for monitoring connected sensors and understanding live conditions.
+      </p>
+      <p>
+        It brings data streaming, telemetry visualization, and alert processing into one focused operational view.
+      </p>
+      <p>
+        <code>SENSE</code> → <code>STREAM</code> → <code>INTERPRET</code> → <code>ACT</code>
+      </p>
+    </td>
+    <td width="57%" valign="top">
+      <img src="./assets/airsense-command.jpg" alt="AirSense command interface presenting connected environmental sensors, live telemetry, trends, and operational alerts" width="100%" />
+    </td>
+  </tr>
+</table>
 
 <br />
 
@@ -51,32 +91,39 @@ AirSense is our environmental monitoring ecosystem for connected sensors and rea
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-<h2 align="center">Our engineering standard</h2>
+## How we engineer
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <strong>01 / PURPOSE-BUILT</strong><br /><br />
-      Every system starts with the problem it must solve—not a template waiting to be reused.
+      <sub>01 / PURPOSE-BUILT</sub>
+      <h3>Start with the real problem.</h3>
+      <p>Architecture, interaction, and priorities follow the outcome the system must create—not a template.</p>
     </td>
     <td width="33%" valign="top">
-      <strong>02 / BUILT TO ENDURE</strong><br /><br />
-      Architecture and implementation shaped for performance, resilience, and sustainable growth.
+      <sub>02 / BUILT TO EVOLVE</sub>
+      <h3>Design beyond launch.</h3>
+      <p>Clear foundations support performance, resilience, maintainability, and the next stage of the product.</p>
     </td>
     <td width="33%" valign="top">
-      <strong>03 / END TO END</strong><br /><br />
-      Product thinking, interface design, engineering, deployment, and ongoing evolution under one roof.
+      <sub>03 / END TO END</sub>
+      <h3>Keep thinking connected.</h3>
+      <p>Product decisions, design, engineering, deployment, and iteration remain part of one delivery discipline.</p>
     </td>
   </tr>
 </table>
 
 <br />
 
+---
+
+<br />
+
 <h2 align="center">Build the system your next stage requires.</h2>
 
 <p align="center">
-  Digital product. Enterprise platform. Connected monitoring system.<br />
-  We bring the clarity and engineering depth to move it forward.
+  Whether it is a digital product, an enterprise platform, or a connected monitoring system,<br />
+  we bring the product clarity and engineering depth to move it forward.
 </p>
 
 <p align="center">
