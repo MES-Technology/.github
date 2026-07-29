@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="MES Technology - Industrial Software & Automation" width="100%" />
+  <img src="./assets/banner.png" alt="MES Technology - Software & Digital Solutions" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/telemetry_motion.svg" alt="Real-time Telemetry Stream" width="100%" />
+  <img src="./assets/telemetry_motion.svg" alt="Dynamic Wave Graphic" width="100%" />
 </p>
 
 <br />
@@ -11,11 +11,11 @@
 <h1 align="center">MES TECHNOLOGY</h1>
 
 <p align="center">
-  <strong>NEXT-GENERATION INDUSTRIAL SOFTWARE &middot; SMART FACTORY DIGITIZATION &middot; EDGE-TO-CLOUD INTELLIGENCE</strong>
+  <strong>WEB APPLICATION DEVELOPMENT &middot; CUSTOM DIGITAL SOLUTIONS &middot; IOT MONITORING SYSTEMS</strong>
 </p>
 
 <p align="center">
-  <em>Bridging physical hardware, real-time sensor streams, and AI-driven telemetry into unified operational powerhouses.</em>
+  <em>Designing and building high-performance web platforms, custom enterprise applications, and smart IoT ecosystems.</em>
 </p>
 
 <br />
@@ -34,29 +34,34 @@
 
 ---
 
-### CORE SOLUTIONS
+### WHAT WE BUILD
 
-#### Manufacturing Execution Systems (MES)
-Custom enterprise platforms designed to monitor, control, and optimize shop-floor operations in real-time. Delivering sub-second data visibility, OEE (Overall Equipment Effectiveness) tracking, and industrial automation built to scale with high-demand production lines.
+#### Custom Web Applications & Industry Platforms
+Modern, fast, and responsive digital solutions tailored for diverse business sectors:
+- Real Estate & Property Portals
+- Restaurant & Cafe Platforms
+- E-Commerce & Boutique Websites
+- Corporate & Business Websites
+- Personal Branding & Professional Portfolios
 
-#### IoT Telemetry & Industrial Sensor Networks (AirSense)
-End-to-end hardware-to-cloud pipelines. From gas sensing and environmental monitoring to automated alert dispatchers, transforming raw physical signals into real-time control room dashboards and instant notifications.
+#### AirSense IoT & Environmental Monitoring
+Industrial-grade air quality and environmental sensor monitoring ecosystem. Real-time data streaming, alert processing, and telemetry visualization.
 
-#### AI-Driven Operational Intelligence
-Predictive maintenance models, real-time anomaly detection, and autonomous control room workflows that empower engineering teams to eliminate downtime before failures occur.
+#### Custom Software Engineering
+Full-stack web development, modern frontend architectures, scalable microservices backends, and cloud infrastructure deployment.
 
 ---
 
 ### WHY MES TECHNOLOGY
 
-- **Bespoke Enterprise Architecture**: Zero reliance on rigid off-the-shelf templates. Every system is engineered specifically for complex, high-stakes operational environments.
-- **Mission-Critical Engineering**: Built for 99.99% uptime, microsecond telemetry processing, and uncompromising security standards.
-- **End-to-End Execution**: Full-stack integration connecting physical sensors, high-concurrency cloud backends, and high-performance executive interfaces.
+- **Tailored Development**: Every project is custom-designed and engineered for performance, responsiveness, and scale.
+- **Modern Tech Stack**: Built using cutting-edge web standards, high-availability cloud infrastructure, and containerized deployment pipelines.
+- **End-to-End Execution**: From concept and UI/UX design to backend implementation, deployment, and ongoing maintenance.
 
 ---
 
 <br />
 
 <p align="center">
-  <sub>Copyright &copy; 2026 <strong>MES Technology</strong>. Empowering the future of Industry 4.0.</sub>
+  <sub>Copyright &copy; 2026 <strong>MES Technology</strong></sub>
 </p>
