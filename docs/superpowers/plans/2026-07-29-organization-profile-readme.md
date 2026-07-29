@@ -116,7 +116,7 @@ Run:
 xmllint --noout profile/assets/airsense-telemetry.svg
 xmllint --noout profile/assets/divider.svg
 rg -n 'SENSORS|STREAM|PROCESS|VISUALIZE|Environmental input|Real-time data|Alerts &amp; signals|Operational view' profile/assets/airsense-telemetry.svg
-! rg -n '<animate|http://|https://|lineGlow' profile/assets/airsense-telemetry.svg profile/assets/divider.svg
+! rg -n '<animate|https://|xlink:href|lineGlow' profile/assets/airsense-telemetry.svg profile/assets/divider.svg
 ```
 
 Expected: XML parsing succeeds, every telemetry marker is found, and the dependency/animation scan returns no matches.
