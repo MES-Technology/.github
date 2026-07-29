@@ -7,6 +7,10 @@
 <h1 align="center">MES TECHNOLOGY</h1>
 
 <p align="center">
+  <img src="./assets/divider.svg" width="100%" />
+</p>
+
+<p align="center">
   <strong>WEB APPLICATION DEVELOPMENT &middot; CUSTOM DIGITAL SOLUTIONS &middot; IOT MONITORING SYSTEMS</strong>
 </p>
 
