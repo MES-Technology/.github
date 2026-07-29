@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">MES Technology capability system</title>
+  <desc id="description">Three connected capability pillars: digital products, enterprise systems, and connected intelligence.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111d"/>
+      <stop offset="1" stop-color="#0a151c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.5"/>
+      <stop offset="0.5" stop-color="#5eead4" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#34d399" stop-opacity="0.5"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#8aa2b8" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="358" rx="18" fill="url(#bg)" stroke="#263d51"/>
+  <rect x="1" y="1" width="1198" height="358" rx="18" fill="url(#grid)"/>
+
+  <g font-family="Montserrat, ui-sans-serif, system-ui, sans-serif">
+    <text x="52" y="58" fill="#7890a7" font-size="11" font-weight="600" letter-spacing="3">CAPABILITY SYSTEM</text>
+    <text x="1148" y="58" fill="#4f687e" font-size="10" text-anchor="end" letter-spacing="2">MES / 01—03</text>
+  </g>
+  <rect x="52" y="79" width="1096" height="1" fill="url(#edge)"/>
+
+  <g transform="translate(52 112)">
+    <g>
+      <rect width="336" height="194" rx="12" fill="#0c1825" stroke="#284155"/>
+      <text x="24" y="45" fill="#22d3ee" font-family="Montserrat, sans-serif" font-size="13" font-weight="600" letter-spacing="2">01</text>
+      <text x="312" y="45" fill="#3c556a" font-family="Montserrat, sans-serif" font-size="11" text-anchor="end">EXPERIENCE</text>
+      <path d="M24 70H312" stroke="#284155"/>
+      <text x="24" y="111" fill="#f1f5f9" font-family="Montserrat, sans-serif" font-size="20" font-weight="600">DIGITAL PRODUCTS</text>
+      <text x="24" y="143" fill="#8da2b5" font-family="Montserrat, sans-serif" font-size="12">Responsive platforms shaped around</text>
+      <text x="24" y="163" fill="#8da2b5" font-family="Montserrat, sans-serif" font-size="12">real users and business workflows.</text>
+      <path d="M278 159h34v-34" fill="none" stroke="#22d3ee" stroke-opacity="0.7" stroke-width="1.5"/>
+      <circle cx="312" cy="125" r="3" fill="#22d3ee"/>
+    </g>
+
+    <g transform="translate(380)">
+      <rect width="336" height="194" rx="12" fill="#0c1825" stroke="#284155"/>
+      <text x="24" y="45" fill="#2dd4bf" font-family="Montserrat, sans-serif" font-size="13" font-weight="600" letter-spacing="2">02</text>
+      <text x="312" y="45" fill="#3c556a" font-family="Montserrat, sans-serif" font-size="11" text-anchor="end">ARCHITECTURE</text>
+      <path d="M24 70H312" stroke="#284155"/>
+      <text x="24" y="111" fill="#f1f5f9" font-family="Montserrat, sans-serif" font-size="20" font-weight="600">ENTERPRISE SYSTEMS</text>
+      <text x="24" y="143" fill="#8da2b5" font-family="Montserrat, sans-serif" font-size="12">Full-stack software engineered for</text>
+      <text x="24" y="163" fill="#8da2b5" font-family="Montserrat, sans-serif" font-size="12">performance, resilience, and scale.</text>
+      <path d="M282 158l15-31 15 31" fill="none" stroke="#2dd4bf" stroke-opacity="0.75" stroke-width="1.5"/>
+      <circle cx="297" cy="127" r="3" fill="#2dd4bf"/>
+    </g>
+
+    <g transform="translate(760)">
+      <rect width="336" height="194" rx="12" fill="#0c1825" stroke="#284155"/>
+      <text x="24" y="45" fill="#34d399" font-family="Montserrat, sans-serif" font-size="13" font-weight="600" letter-spacing="2">03</text>
+      <text x="312" y="45" fill="#3c556a" font-family="Montserrat, sans-serif" font-size="11" text-anchor="end">INTELLIGENCE</text>
+      <path d="M24 70H312" stroke="#284155"/>
+      <text x="24" y="111" fill="#f1f5f9" font-family="Montserrat, sans-serif" font-size="20" font-weight="600">CONNECTED SYSTEMS</text>
+      <text x="24" y="143" fill="#8da2b5" font-family="Montserrat, sans-serif" font-size="12">IoT telemetry transformed into</text>
+      <text x="24" y="163" fill="#8da2b5" font-family="Montserrat, sans-serif" font-size="12">real-time operational visibility.</text>
+      <path d="M278 150h10l8-15 8 24 8-17" fill="none" stroke="#34d399" stroke-opacity="0.75" stroke-width="1.5"/>
+    </g>
+
+    <path d="M336 97H380M716 97H760" stroke="url(#accent)" stroke-width="1.5" stroke-dasharray="3 6"/>
+    <circle cx="358" cy="97" r="3" fill="#27d6c2"/>
+    <circle cx="738" cy="97" r="3" fill="#31d5a1"/>
+  </g>
+</svg>
