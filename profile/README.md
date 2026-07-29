@@ -2,10 +2,6 @@
   <img src="./assets/banner.png" alt="MES Technology - Software & Digital Solutions" width="100%" />
 </p>
 
-<p align="center">
-  <img src="./assets/telemetry_motion.svg" alt="Dynamic Wave Graphic" width="100%" />
-</p>
-
 <br />
 
 <h1 align="center">MES TECHNOLOGY</h1>
@@ -32,7 +28,9 @@
 
 <br />
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" />
+</p>
 
 ### WHAT WE BUILD
 
@@ -50,7 +48,11 @@ Industrial-grade air quality and environmental sensor monitoring ecosystem. Real
 #### Custom Software Engineering
 Full-stack web development, modern frontend architectures, scalable microservices backends, and cloud infrastructure deployment.
 
----
+<br />
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" />
+</p>
 
 ### WHY MES TECHNOLOGY
 
@@ -58,7 +60,11 @@ Full-stack web development, modern frontend architectures, scalable microservice
 - **Modern Tech Stack**: Built using cutting-edge web standards, high-availability cloud infrastructure, and containerized deployment pipelines.
 - **End-to-End Execution**: From concept and UI/UX design to backend implementation, deployment, and ongoing maintenance.
 
----
+<br />
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" />
+</p>
 
 <br />
 
